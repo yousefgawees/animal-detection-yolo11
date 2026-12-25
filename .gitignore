@@ -1,0 +1,12 @@
+# Credentials
+kaggle.json
+.env
+# Data, weights and run output
+*.pt
+*.zip
+dataset_raw/
+dataset_processed/
+runs/
+logs/
+__pycache__/
+.ipynb_checkpoints/
